@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Receipt Desk</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Receipt Desk</h1>
+        <p>Split a dollar bill down to the last cent.</p>
+      </header>
+      <section aria-label="Controls">
+        <label
+          >Subtotal ($)<input
+            id="bill"
+            type="number"
+            value="80"
+            min="0"
+            max="100000"
+            step="0.01"
+            required
+        /></label>
+        <div class="buttons"></div>
+      </section>
+      <article aria-label="Results">
+        <div id="preview"></div>
+        <dl></dl>
+      </article>
+    </main>
+  </body>
+</html>
