@@ -1,0 +1,25 @@
+const controls = [...document.querySelectorAll("input")];
+const results = document.querySelector("dl");
+const preview = document.querySelector("#preview");
+function update() {
+  const [bill, tax, tip, people] = controls.map((input) =>
+    input.type === "color" ? input.value : input.valueAsNumber,
+  );
+  const cents = Math.round(bill * 100);
+  const charge = (rate) => Math.round((cents * Math.round(rate * 100)) / 10000);
+  const total = cents + charge(tax) + charge(tip);
+  const share = Math.floor(total / people);
+  const extra = total % people;
+  const money = (value) => "$" + (value / 100).toFixed(2);
+  results.replaceChildren();
+  function row(label, value) {
+    const term = document.createElement("dt");
+    const definition = document.createElement("dd");
+    term.textContent = label;
+    definition.textContent = value;
+    results.append(term, definition);
+  }
+  row("Total", money(total));
+}
+
+update();
