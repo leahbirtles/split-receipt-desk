@@ -20,6 +20,7 @@ function update() {
     results.append(term, definition);
   }
   row("Total", money(total));
+  row("Tax charge", money(charge(tax)));
 }
 
 update();
