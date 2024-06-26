@@ -21,6 +21,7 @@ function update() {
   }
   row("Total", money(total));
   row("Tax charge", money(charge(tax)));
+  row("Tip amount", money(charge(tip)));
 }
 
 update();
