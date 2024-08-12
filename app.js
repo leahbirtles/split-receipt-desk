@@ -23,6 +23,7 @@ function update() {
   row("Tax charge", money(charge(tax)));
   row("Tip amount", money(charge(tip)));
   row("Base share", money(share));
+  row("Guests paying base", people - extra);
 }
 
 update();
