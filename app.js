@@ -24,6 +24,7 @@ function update() {
   row("Tip amount", money(charge(tip)));
   row("Base share", money(share));
   row("Guests paying base", people - extra);
+  row("Extra cent group", extra ? extra + " × " + money(share + 1) : "None");
 }
 
 update();
