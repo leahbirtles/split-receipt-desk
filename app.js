@@ -26,5 +26,6 @@ function update() {
   row("Guests paying base", people - extra);
   row("Extra cent group", extra ? extra + " × " + money(share + 1) : "None");
 }
+for (const input of controls) input.addEventListener("input", update);
 
 update();
