@@ -31,6 +31,9 @@ function update() {
   row("Base share", money(share));
   row("Guests paying base", people - extra);
   row("Extra cent group", extra ? extra + " × " + money(share + 1) : "None");
+
+  preview.textContent =
+    people + " seats • " + money(cents) + " before tax and tip";
 }
 for (const input of controls) input.addEventListener("input", update);
 
