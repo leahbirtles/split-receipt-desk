@@ -1,0 +1,8 @@
+#preview,
+dl {
+  font-family: monospace;
+  border-block: 2px dashed currentColor;
+}
+#preview {
+  text-align: center;
+}
