@@ -36,5 +36,13 @@ function update() {
     people + " seats • " + money(cents) + " before tax and tip";
 }
 for (const input of controls) input.addEventListener("input", update);
+function apply(values) {
+  controls.forEach((input, index) => (input.value = values[index]));
+  update();
+}
+document.querySelector(".buttons").addEventListener("click", (event) => {
+  const values = event.target.dataset.values;
+  if (values) apply(values.split(","));
+});
 
 update();
