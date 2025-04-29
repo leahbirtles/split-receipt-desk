@@ -6,3 +6,10 @@ dl {
 #preview {
   text-align: center;
 }
+body {
+  --accent: #1b4388;
+  background: #e7f1ff;
+  color: #242324;
+  font: 1rem/1.5 system-ui;
+  margin: 0;
+}
