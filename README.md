@@ -7,3 +7,9 @@ Commit dates show a synthetic demo history. They do not record actual developmen
 ## Run locally
 
 Open `index.html` in a modern browser. No build or network connection required.
+
+## Using Receipt Desk
+
+Choose a preset or edit the fields. Reset restores the opening example. Copy results uses the browser clipboard when available.
+
+Tax and tip both use the subtotal and round separately to cents. Assign one additional cent to each guest in the extra cent group.
