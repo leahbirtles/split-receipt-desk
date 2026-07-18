@@ -12,6 +12,9 @@ try {
   assert.equal(await rows.locator("dd").count(), 6);
   for (const field of await inputs.all())
     assert.ok(await field.evaluate((node) => node.labels.length));
+  for (const [index, value] of [10, 0, 0, 3].entries())
+    await inputs.nth(index).fill(String(value));
+  assert.ok((await rows.innerText()).includes("1 × $3.34"));
 } finally {
   await browser.close();
 }
