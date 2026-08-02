@@ -15,6 +15,11 @@ try {
   for (const [index, value] of [10, 0, 0, 3].entries())
     await inputs.nth(index).fill(String(value));
   assert.ok((await rows.innerText()).includes("1 × $3.34"));
+  await page.getByRole("button", { name: "Lunch", exact: true }).click();
+  assert.deepEqual(
+    await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
+    ["32", "7", "15", "2"],
+  );
 } finally {
   await browser.close();
 }
