@@ -35,6 +35,8 @@ try {
     await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
     ["18", "0", "10", "1"],
   );
+  await page.locator("#reset").click();
+  assert.ok((await rows.innerText()).includes("$100.00"));
 } finally {
   await browser.close();
 }
